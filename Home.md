@@ -1,0 +1,1 @@
+BayCANN stands for Bayesian Calibration with Artificial Neural Networks.  
